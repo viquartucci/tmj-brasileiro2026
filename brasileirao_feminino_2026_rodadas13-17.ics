@@ -1,0 +1,385 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TMJ//Brasileirao Feminino 2026//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Brasileirão Feminino 2026 — Rodadas 13-17
+X-WR-TIMEZONE:America/Los_Angeles
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bra-fem-2026-md13-01@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260724T150000
+DTEND;TZID=America/Los_Angeles:20260724T170000
+SUMMARY:⚽ América Mineiro x Santos (Rodada 13)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 13 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md13-02@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260724T150000
+DTEND;TZID=America/Los_Angeles:20260724T170000
+SUMMARY:⚽ Flamengo x Grêmio (Rodada 13)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 13 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md13-03@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260724T160000
+DTEND;TZID=America/Los_Angeles:20260724T180000
+SUMMARY:⚽ Internacional (RS) x Fluminense (Rodada 13)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 13 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md13-04@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260724T173000
+DTEND;TZID=America/Los_Angeles:20260724T193000
+SUMMARY:⚽ Cruzeiro (MG) x São Paulo (Rodada 13)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 13 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md13-05@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260725T120000
+DTEND;TZID=America/Los_Angeles:20260725T140000
+SUMMARY:⚽ Mixto x Palmeiras (Rodada 13)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 13 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md13-06@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260725T130000
+DTEND;TZID=America/Los_Angeles:20260725T150000
+SUMMARY:⚽ Bragantino x Atlético Mineiro (Rodada 13)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 13 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md13-07@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260726T070000
+DTEND;TZID=America/Los_Angeles:20260726T090000
+SUMMARY:⚽ Corinthians x Vitória (Rodada 13)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 13 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md13-08@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260726T110000
+DTEND;TZID=America/Los_Angeles:20260726T130000
+SUMMARY:⚽ Juventude x Ferroviária (Rodada 13)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 13 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md13-09@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260727T150000
+DTEND;TZID=America/Los_Angeles:20260727T170000
+SUMMARY:⚽ Bahia x Botafogo (Rodada 13)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 13 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md14-10@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260801T110000
+DTEND;TZID=America/Los_Angeles:20260801T130000
+SUMMARY:⚽ Cruzeiro (MG) x Botafogo (Rodada 14)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 14 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md14-11@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260801T110000
+DTEND;TZID=America/Los_Angeles:20260801T130000
+SUMMARY:⚽ Fluminense x Bragantino (Rodada 14)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 14 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md14-12@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260801T140000
+DTEND;TZID=America/Los_Angeles:20260801T160000
+SUMMARY:⚽ Mixto x Atlético Mineiro (Rodada 14)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 14 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md14-13@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260801T160000
+DTEND;TZID=America/Los_Angeles:20260801T180000
+SUMMARY:⚽ Grêmio x América Mineiro (Rodada 14)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 14 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md14-14@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260801T170000
+DTEND;TZID=America/Los_Angeles:20260801T190000
+SUMMARY:⚽ Vitória x São Paulo (Rodada 14)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 14 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md14-15@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260802T070000
+DTEND;TZID=America/Los_Angeles:20260802T090000
+SUMMARY:⚽ Santos x Juventude (Rodada 14)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 14 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md14-16@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260802T070000
+DTEND;TZID=America/Los_Angeles:20260802T090000
+SUMMARY:⚽ Palmeiras x Internacional (RS) (Rodada 14)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 14 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md14-17@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260802T140000
+DTEND;TZID=America/Los_Angeles:20260802T160000
+SUMMARY:⚽ Ferroviária x Bahia (Rodada 14)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 14 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md14-18@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260803T143000
+DTEND;TZID=America/Los_Angeles:20260803T163000
+SUMMARY:⚽ Flamengo x Corinthians (Rodada 14)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 14 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md15-19@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260807T173000
+DTEND;TZID=America/Los_Angeles:20260807T193000
+SUMMARY:⚽ Botafogo x Fluminense (Rodada 15)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 15 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md15-20@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260808T110000
+DTEND;TZID=America/Los_Angeles:20260808T130000
+SUMMARY:⚽ Atlético Mineiro x Bahia (Rodada 15)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 15 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md15-21@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260808T120000
+DTEND;TZID=America/Los_Angeles:20260808T140000
+SUMMARY:⚽ Ferroviária x Palmeiras (Rodada 15)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 15 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md15-22@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260809T070000
+DTEND;TZID=America/Los_Angeles:20260809T090000
+SUMMARY:⚽ Grêmio x Cruzeiro (MG) (Rodada 15)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 15 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md15-23@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:⚽ Juventude x Mixto (Rodada 15)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 15 de 17. Horário a definir (TBD).\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md15-24@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260809T120000
+DTEND;TZID=America/Los_Angeles:20260809T140000
+SUMMARY:⚽ Corinthians x Santos (Rodada 15)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 15 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md15-25@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260809T140000
+DTEND;TZID=America/Los_Angeles:20260809T160000
+SUMMARY:⚽ São Paulo x Bragantino (Rodada 15)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 15 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md15-26@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260810T110000
+DTEND;TZID=America/Los_Angeles:20260810T130000
+SUMMARY:⚽ Vitória x Internacional (RS) (Rodada 15)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 15 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md15-27@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260810T170000
+DTEND;TZID=America/Los_Angeles:20260810T190000
+SUMMARY:⚽ América Mineiro x Flamengo (Rodada 15)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 15 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md16-28@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260814T160000
+DTEND;TZID=America/Los_Angeles:20260814T180000
+SUMMARY:⚽ Internacional (RS) x Ferroviária (Rodada 16)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 16 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md16-29@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260814T170000
+DTEND;TZID=America/Los_Angeles:20260814T190000
+SUMMARY:⚽ Atlético Mineiro x Grêmio (Rodada 16)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 16 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md16-30@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260815T110000
+DTEND;TZID=America/Los_Angeles:20260815T130000
+SUMMARY:⚽ Fluminense x América Mineiro (Rodada 16)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 16 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md16-31@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260815T120000
+DTEND;TZID=America/Los_Angeles:20260815T140000
+SUMMARY:⚽ Bahia x Corinthians (Rodada 16)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 16 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md16-32@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260815T130000
+DTEND;TZID=America/Los_Angeles:20260815T150000
+SUMMARY:⚽ Bragantino x Vitória (Rodada 16)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 16 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md16-33@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:⚽ Mixto x Cruzeiro (MG) (Rodada 16)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 16 de 17. Horário a definir (TBD).\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md16-34@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260816T070000
+DTEND;TZID=America/Los_Angeles:20260816T090000
+SUMMARY:⚽ Botafogo x São Paulo (Rodada 16)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 16 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md16-35@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260816T070000
+DTEND;TZID=America/Los_Angeles:20260816T090000
+SUMMARY:⚽ Santos x Flamengo (Rodada 16)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 16 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md16-36@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260816T140000
+DTEND;TZID=America/Los_Angeles:20260816T160000
+SUMMARY:⚽ Palmeiras x Juventude (Rodada 16)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 16 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md17-37@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260822T140000
+DTEND;TZID=America/Los_Angeles:20260822T160000
+SUMMARY:⚽ Vitória x Santos (Rodada 17)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 17 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md17-38@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260822T140000
+DTEND;TZID=America/Los_Angeles:20260822T160000
+SUMMARY:⚽ Ferroviária x Fluminense (Rodada 17)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 17 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md17-39@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260822T140000
+DTEND;TZID=America/Los_Angeles:20260822T160000
+SUMMARY:⚽ Corinthians x Internacional (RS) (Rodada 17)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 17 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md17-40@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260822T140000
+DTEND;TZID=America/Los_Angeles:20260822T160000
+SUMMARY:⚽ Juventude x Bahia (Rodada 17)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 17 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md17-41@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260822T140000
+DTEND;TZID=America/Los_Angeles:20260822T160000
+SUMMARY:⚽ Cruzeiro (MG) x Palmeiras (Rodada 17)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 17 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md17-42@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260822T140000
+DTEND;TZID=America/Los_Angeles:20260822T160000
+SUMMARY:⚽ São Paulo x Mixto (Rodada 17)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 17 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md17-43@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260822T140000
+DTEND;TZID=America/Los_Angeles:20260822T160000
+SUMMARY:⚽ América Mineiro x Bragantino (Rodada 17)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 17 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md17-44@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260822T140000
+DTEND;TZID=America/Los_Angeles:20260822T160000
+SUMMARY:⚽ Flamengo x Atlético Mineiro (Rodada 17)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 17 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+BEGIN:VEVENT
+UID:bra-fem-2026-md17-45@tmj
+DTSTAMP:20260717T013349Z
+DTSTART;TZID=America/Los_Angeles:20260822T140000
+DTEND;TZID=America/Los_Angeles:20260822T160000
+SUMMARY:⚽ Grêmio x Botafogo (Rodada 17)
+DESCRIPTION:Brasileirão Feminino Série A 2026 — Rodada 17 de 17\n\nOferecimento da TMJ\, onde o futebol feminino domina!\nInstagram: https://www.instagram.com/tmjwf/
+END:VEVENT
+END:VCALENDAR
